@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio</title>
+    <meta name="description" content="">
+    <meta name="author" content="leandro">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Portafolio Leandro</h1>
+        <img src="img/avatar.jpg" alt="imagen de avatar">
+        <nav>
+            <ul>
+                <li><a href="#sobre_mi">Sobre mi</a></li>
+                <li><a href="#proyectos">Proyectos</a></li>
+                <li><a href="#formulario">Contacto</a></li>
+                <li><a href="#formacion">formacion</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="sobre_mi">
+            <h2>Sobre mi</h2>
+            <p>Mi nombre es leandro Pe;a me gusta la tecnologia aprender y pasarla bien, me gustan los deportes ver series, peliculas, animes etc.</p><br>
+
+            <ul><strong>Mis habilidades</strong>
+                <li class="box">resolucion de problemas</li>
+                <li class="box">Trabajo en equipo</li>
+                <li class="box">security junior</li>
+                <li class="box">ingles basico</li>
+                <li class="box">redes junior</li>
+            </ul>
+
+        </section>
+        <section id="formacion">
+            <h2>formacion</h2>
+            <h3>Mis estudios</h3>
+            <ul>
+                <li class="boxi">Bachillerato</li>
+                <li class="boxi">NDG Linux "Cisco networking academy"</li>
+                <li class="boxi">CCNA1 "Cisco networking academy"</li>
+                <li class="boxi">CCNA2 "Cisco networking academy"</li>
+            </ul>
+
+
+
+        </section>
+        <section id="proyectos">
+            <h2>Proyectos</h2>
+            <article>
+                <h3>App de fitness</h3>
+                <img src="img/mancuernas.jpg" alt="imagen de mancuernas">
+                <p>Aplicacion que te ayudara a estruturar y mejorar tus entrenamientos para lograr tu cambio fisico deseado.</p>
+            </article>
+            <article>
+                <h3>restaurante</h3>
+                <img src="img/restaurante.jpg" alt="imagen de restaurante animado">
+                <p>Aplicacion de restaurante para que puedas hacer tus pedidos desde casa.</p>
+            </article>   
+            <article>
+                <h3>Tienda de ropa</h3>
+                <img src="img/tienda.jpg" alt="tienda animada">
+                <p>Aplicacion de tienda para ver ofertas y hacer pedidos online de nuestros productos.</p>
+            </article>
+
+        </section>
+        <section id="formulario">
+        <h2>Contacto</h2>
+        <form>
+            <label for="Nombre">Nombre:</label><br>
+            <input type="text" id="Nombre" name="Nombre" placeholder="Leandro" required autofocus autocomplete ><br><br>
+
+            <label for="Email">Escriba su Email:</label><br>
+            <input type="email" id="Email" name="Email" placeholder="*****@gmail.com" required pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$"><br><br>
+            
+            <label for="Asunto">Asunto:</label><br>
+            <input type="text" id="Asunto" name="Asunto" required ></input><br><br>
+
+            <label for="mensaje">Mensaje:</label><br>
+            <textarea name="Comentario" id="mensaje"  maxlength="100"></textarea><br><br>
+
+            <button type="submit" value="subir">Subir</button>
+            <button type="reset" value="resetear">Reiniciar</button>
+        </form>  
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 Leandro A. pe;a. Todos los derechos reservados.</p>
+        <ul>
+            <li><a href="https://github.com/leandropl15?tab=repositories" target="_blank">GitHub</a></li>
+        </ul>
+    </footer>
+    
+</body>
+</html>
